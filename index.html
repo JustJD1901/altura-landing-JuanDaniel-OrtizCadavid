@@ -107,7 +107,7 @@
         </section>
 
         <section id="faq" class="scroll-mt-24 py-16">
-            <div class="grid md:grid-cols-2 justify-start items-center gap-8 mx-10 md:mx-30 ">
+            <div class="grid md:grid-cols-2 justify-start items-center gap-8 mx-10 md:mx-30">
                 <div class="flex flex-col gap-3">
                     <h2 class="text-text text-2xl md:text-3xl font-bold">Preguntas frecuentes</h2>
                     <div class="py-3">
@@ -154,99 +154,109 @@
             </div>
         </section>
 
-        <section id="testimonials">
-            <h2 class="text-text">Lo que dice nuestra comunidad</h2>
-            <article class="bg-accent text-on-accent" id="testimonial-1">
-                <div>
-                    <div>
-                        <figure><img src="" alt="" aria-hidden="true"></figure>
-                    </div>
-                    <div>
-                        <h3 class="font-semibold">Laura Mejía</h3>
-                        <p>Diseñadora freelance</p>
-                    </div>
+        <section class="scroll-mt-24 py-16" id="testimonials">
+            <div class="grid justify-start items-center gap-8 mx-10 md:mx-30">
+                <h2 class="text-text text-2xl md:text-3xl font-bold">Lo que dice nuestra comunidad</h2>
+                <div class="grid md:grid-cols-3 gap-5">
+                    <article class="bg-accent text-on-accent rounded-card px-4 py-4 flex flex-col" id="testimonial-1">
+                        <div>
+                            <div>
+                                <figure><img src="" alt="" aria-hidden="true"></figure>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">Laura Mejía</h3>
+                                <p>Diseñadora freelance</p>
+                            </div>
+                        </div>
+                        <div>
+                            <blockquote>"Desde que trabajo en Altura soy el doble de
+                                productiva. Y el café es buenísimo."</blockquote>
+                        </div>
+                    </article>
+                    <article class="bg-surface rounded-card px-4 py-4 flex flex-col" id="testimonial-2">
+                        <div>
+                            <div>
+                                <figure><img src="" alt="" aria-hidden="true"></figure>
+                            </div>
+                            <div>
+                                <h3 class="text-text font-semibold">Andrés Cardona</h3>
+                                <p class="text-muted">CEO de una startup</p>
+                            </div>
+                        </div>
+                        <div>
+                            <blockquote class="text-muted">"Pasamos de tres a doce personas sin cambiar de
+                                oficina. Crecieron con nosotros."</blockquote>
+                        </div>
+                    </article>
+                    <article class="bg-surface rounded-card px-4 py-4 flex flex-col" id="testimonial-3">
+                        <div>
+                            <div>
+                                <figure><img src="" alt="" aria-hidden="true"></figure>
+                            </div>
+                            <div>
+                                <h3 class="text-text font-semibold">Sofía Rendón</h3>
+                                <p class="text-muted">Desarrolladora remota</p>
+                            </div>
+                        </div>
+                        <div>
+                            <blockquote class="text-muted">"Encontré una comunidad increíble. Ya no
+                                trabajo sola desde la casa."</blockquote>
+                        </div>
+                    </article>
                 </div>
-                <div>
-                    <blockquote>"Desde que trabajo en Altura soy el doble de
-                        productiva. Y el café es buenísimo."</blockquote>
-                </div>
-            </article>
-            <article id="testimonial-2">
-                <div>
-                    <div>
-                        <figure><img src="" alt="" aria-hidden="true"></figure>
-                    </div>
-                    <div>
-                        <h3 class="text-text">Andrés Cardona</h3>
-                        <p class="text-muted">CEO de una startup</p>
-                    </div>
-                </div>
-                <div>
-                    <blockquote class="text-muted">"Pasamos de tres a doce personas sin cambiar de
-                        oficina. Crecieron con nosotros."</blockquote>
-                </div>
-            </article>
-            <article id="testimonial-3">
-                <div>
-                    <div>
-                        <figure><img src="" alt="" aria-hidden="true"></figure>
-                    </div>
-                    <div>
-                        <h3 class="text-text">Sofía Rendón</h3>
-                        <p class="text-muted">Desarrolladora remota</p>
-                    </div>
-                </div>
-                <div>
-                    <blockquote class="text-muted">"Encontré una comunidad increíble. Ya no
-                        trabajo sola desde la casa."</blockquote>
-                </div>
-            </article>
+            </div>
         </section>
 
-        <section id="prices">
-            <h2 class="text-text">Elige el plan que se ajusta a ti</h2>
-            <article>
-                <h3 class="text-text">Flexible</h3>
-                <p class="text-text">$350.000 <span>COP/mes</span></p>
-                <div>
-                    <ul class="text-muted">
-                        <li>10 días al mes</li>
-                        <li>Internety café incluidos</li>
-                        <li>Acceso a las 3 sedes</li>
-                    </ul>
+        <section class="scroll-mt-24 py-16" id="prices">
+            <div class="grid justify-start items-center gap-8 mx-10 md:mx-30">
+                <h2 class="text-text text-2xl md:text-3xl font-bold text-center">Elige el plan que se ajusta a ti</h2>
+                <div class="grid md:grid-cols-3 gap-5">
+                    <article class="bg-surface rounded-card px-4 py-4 flex flex-col gap-3">
+                        <h3 class="text-text font-semibold">Flexible</h3>
+                        <p class="text-text font-bold text-2xl">$350.000 <span class="text-muted font-light text-sm">COP/mes</span></p>
+                        <div>
+                            <ul class="text-muted">
+                                <li>10 días al mes</li>
+                                <li>Internety café incluidos</li>
+                                <li>Acceso a las 3 sedes</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <a href="#faq" class="border border-accent text-accent px-4 py-2 self-center rounded-pill">Quiero este plan</a>
+                        </div>
+                    </article>
+                    <article class="bg-accent text-on-accent rounded-card px-4 py-4 flex flex-col gap-3">
+                        <div class="flex gap-2 justify-start items-center">
+                            <h3 class="font-semibold">Equipo</h3><span class="bg-bg text-accent rounded-pill px-2 py-1">Más elegido</span>
+                        </div>
+                        <p class="font-bold text-2xl">$1.200.000 <span class="font-light text-sm">COP/mes</span></p>
+                        <div>
+                            <ul>
+                                <li>Oficina privada para 4 personas</li>
+                                <li>10 horas de sala de reunión</li>
+                                <li>Dirección comercial</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <a href="#faq" class="bg-bg text-accent px-4 py-2 self-center rounded-pill">Quiero este plan</a>
+                        </div>
+                    </article>
+                    <article class="bg-surface rounded-card px-4 py-4 flex flex-col gap-3">
+                        <h3 class="text-text font-semibold">Empresa</h3>
+                        <p class="text-text font-bold text-2xl">$2.500.000 <span class="text-muted font-light text-sm">COP/mes</span></p>
+                        <div>
+                            <ul class="text-muted">
+                                <li>Piso privado para 10 personas</li>
+                                <li>Salas de reunión ilimitadas</li>
+                                <li>Soporte prioritario</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <a href="#faq" class="border px-4 py-2 self-center rounded-pill border-accent text-accent">Quiero este plan</a>
+                        </div>
+                    </article>
                 </div>
-                <div>
-                    <a href="#faq" class="border border-accent text-accent">Quiero este plan</a>
-                </div>
-            </article>
-            <article class="bg-accent text-on-accent">
-                <h3>Equipo</h3> <span class="bg-bg text-accent">Más elegido</span>
-                <p>$1.200.000 COP/mes</p>
-                <div>
-                    <ul>
-                        <li>Oficina privada para 4 personas</li>
-                        <li>10 horas de sala de reunión</li>
-                        <li>Dirección comercial</li>
-                    </ul>
-                </div>
-                <div>
-                    <a href="#faq" class="bg-bg text-accent">Quiero este plan</a>
-                </div>
-            </article>
-            <article>
-                <h3 class="text-text">Empresa</h3>
-                <p class="text-text">$2.500.000 <span>COP/mes</span></p>
-                <div>
-                    <ul class="text-muted">
-                        <li>Piso privado para 10 personas</li>
-                        <li>Salas de reunión ilimitadas</li>
-                        <li>Soporte prioritario</li>
-                    </ul>
-                </div>
-                <div>
-                    <a href="#faq" class="border border-accent text-accent">Quiero este plan</a>
-                </div>
-            </article>
+            </div>
         </section>
     </main>
 
