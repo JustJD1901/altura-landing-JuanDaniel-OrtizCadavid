@@ -11,34 +11,61 @@
     <link rel="stylesheet" href="./css/output.css">
 </head>
 
-<body class="font-poppins">
-    <header class="bg-bg" id="home">
-        <p> <span class="font-bold text-text">Altura</span><span class="text-accent">Cowork</span></p>
+<body class="bg-bg font-poppins">
+    <header class="bg-bg sticky top-0 z-10" id="home">
+        <div class="flex justify-between mx-8 mt-6">
+            <p> <span class="font-bold text-text text-2xl">Altura</span><span class="text-accent text-md">Cowork</span>
+            </p>
 
-        <nav aria-label="Navegación principal">
-            <ul class="text-muted">
-                <li><a href="#home">Inicio</a></li>
-                <li><a href="#about">Nosotros</a></li>
-                <li><a href="#spaces">Espacios</a></li>
-                <li><a href="#faq">Preguntas</a></li>
-                <li><a href="#testimonials">Opiniones</a></li>
-                <li><a href="#prices">Precios</a></li>
-            </ul>
-        </nav>
+            <details class="md:hidden">
+                <summary class="list-none border border-accent text-text rounded-pill self-start px-4 py-2">
+                    Menú
+                </summary>
+                <nav class="absolute left-0 w-full p-4" aria-label="Navegación principal">
+                    <ul class="text-muted flex flex-col gap-3">
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#spaces">Espacios</a></li>
+                        <li><a href="#faq">Preguntas</a></li>
+                        <li><a href="#testimonials">Opiniones</a></li>
+                        <li><a href="#prices">Precios</a></li>
+                    </ul>
+                </nav>
+            </details>
+
+            <nav class="hidden md:block" aria-label="Navegación principal">
+                <ul class="text-muted flex gap-5">
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#spaces">Espacios</a></li>
+                    <li><a href="#faq">Preguntas</a></li>
+                    <li><a href="#testimonials">Opiniones</a></li>
+                    <li><a href="#prices">Precios</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main class="bg-bg">
-        <section>
-            <h1 class="text-text font-bold"><span class="text-accent">Espacios que impulsan</span> <span>tu forma de trabajar</span>
-            </h1>
-            <p class="text-muted">Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca
-                sin preocuparse por nada más.</p>
-            <form action="#about">
-                <label for="email-1"></label>
-                <input type="email" name="email-1" class="text-muted" id="" autocomplete="email" placeholder="tucorreo@ejemplo.com"
-                    required>
-            </form>
-            <button type="submit" class="bg-accent text-on-accent">Reservar visita</button>
+        <section class="mx-10 md:mx-60 text-center py-24">
+            <div class="">
+                <h1 class="text-text font-bold text-4xl md:text-6xl leading-tight"><span class="text-accent">Espacios
+                        que impulsan</span> <span>tu forma de
+                        trabajar</span>
+                </h1>
+                <p class="text-muted">Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y
+                    crezca
+                    sin preocuparse por nada más.</p>
+                <div class="flex flex-col md:flex md:flex-row gap-3 justify-center items-center mt-3">
+                    <form action="#about">
+                        <input type="email" name="email-1" class="text-muted border border-muted rounded-pill px-4 py-2"
+                            id="" autocomplete="email" placeholder="tucorreo@ejemplo.com" required>
+                    </form>
+                    <button type="submit"
+                        class="bg-accent text-on-accent rounded-pill px-4 py-2 font-semibold self-center">Reservar
+                        visita</button>
+                </div>
+            </div>
         </section>
 
         <section id="about">
@@ -106,8 +133,8 @@
                     promociones y novedades de la comunidad.</p>
                 <form action="#faq">
                     <label for="email-2"></label>
-                    <input type="email" name="email-2" class="text-muted" id="" autocomplete="email" placeholder="tucorreo@ejemplo.com"
-                        required>
+                    <input type="email" name="email-2" class="text-muted" id="" autocomplete="email"
+                        placeholder="tucorreo@ejemplo.com" required>
                 </form>
                 <button type="submit" class="bg-accent text-on-accent">Suscribirme</button>
             </div>
@@ -189,7 +216,7 @@
                     </ul>
                 </div>
                 <div>
-                    <a href="#faq" class="bg-bg text-accent" >Quiero este plan</a>
+                    <a href="#faq" class="bg-bg text-accent">Quiero este plan</a>
                 </div>
             </article>
             <article>
