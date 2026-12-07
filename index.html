@@ -13,7 +13,7 @@
 
 <body class="bg-bg font-poppins">
     <header class="bg-bg sticky top-0 z-10" id="home">
-        <div class="flex justify-between mx-8 mt-6">
+        <div class="flex items-center max-w-6xl justify-between mx-8 mt-6 py-8">
             <p> <span class="font-bold text-text text-2xl">Altura</span><span class="text-accent text-md">Cowork</span>
             </p>
 
@@ -68,32 +68,42 @@
             </div>
         </section>
 
-        <section id="about">
-            <h2 class="text-text">Un lugar pensado para concentrarte y conectar</h2>
-            <p class="text-muted">Tenemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra, café de
-                origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto.</p>
-            <a href="#spaces" class="bg-accent text-on-accent">Ver espacios →</a>
-            <img src="" alt="Imagen de personas trabajando en un coworking" class="text-muted">
+        <section id="about" class="scroll-mt-24 py-16">
+            <div class="grid md:grid-cols-2 gap-6 mx-10 md:mx-30">
+                <div class="flex flex-col gap-3 text-justify">
+                    <h2 class="text-text text-2xl md:text-3xl font-bold">Un lugar pensado para concentrarte y conectar</h2>
+                    <p class="text-muted">Tenemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra, café de
+                        origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto.</p>
+                    <a href="#spaces" class="bg-accent text-on-accent rounded-pill px-4 py-2 font-semibold self-start">Ver espacios →</a>
+                </div>
+                <img src="./assets/img/img-coworking.jpg" width="800px" height="400px" alt="Imagen de personas trabajando en un coworking" class="text-muted rounded-2xl">
+            </div>
         </section>
 
-        <section id="spaces">
-            <h2 class="text-text">Planes para cada etapa de tu equipo</h2>
-            <p class="text-muted">Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.</p>
-            <article>
-                <figure><img src="" alt="" aria-hidden="true"></figure>
-                <h3 class="text-text">Escritorio flexible</h3>
-                <p class="text-muted">Elige cualquier puesto libre y trabaja el día que quieras.</p>
-            </article>
-            <article>
-                <figure><img src="" alt="" aria-hidden="true"></figure>
-                <h3 class="text-text">Oficina privada</h3>
-                <p class="text-muted">Un espacio cerrado para tu equipo, con llave y mobiliario incluido.</p>
-            </article>
-            <article>
-                <figure><img src="" alt="" aria-hidden="true"></figure>
-                <h3 class="text-text">Salas de reunión</h3>
-                <p class="text-muted">Resérvalas por horas, con pantalla y videollamada listas.</p>
-            </article>
+        <section id="spaces" class="scroll-mt-24 py-16">
+            <div class="grid md:grid-cols-2 justify-center items-center gap-6 mx-10 md:mx-30">
+                <div>
+                    <h2 class="text-text text-2xl md:text-3xl font-bold">Planes para cada etapa de tu equipo</h2>
+                    <p class="text-muted">Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.</p>
+                </div>
+                <div class="flex flex-col gap-5">
+                    <article class="bg-surface rounded-card px-4 py-4">
+                        <figure><img src="" alt="" aria-hidden="true"></figure>
+                        <h3 class="text-text font-semibold">Escritorio flexible</h3>
+                        <p class="text-muted">Elige cualquier puesto libre y trabaja el día que quieras.</p>
+                    </article>
+                    <article class="bg-surface rounded-card px-4 py-4">
+                        <figure><img src="" alt="" aria-hidden="true"></figure>
+                        <h3 class="text-text font-semibold">Oficina privada</h3>
+                        <p class="text-muted">Un espacio cerrado para tu equipo, con llave y mobiliario incluido.</p>
+                    </article>
+                    <article class="bg-surface rounded-card px-4 py-4">
+                        <figure><img src="" alt="" aria-hidden="true"></figure>
+                        <h3 class="text-text font-semibold">Salas de reunión</h3>
+                        <p class="text-muted">Resérvalas por horas, con pantalla y videollamada listas.</p>
+                    </article>
+                </div>
+            </div>
         </section>
 
         <section id="faq">
